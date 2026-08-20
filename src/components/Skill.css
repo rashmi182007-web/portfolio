@@ -1,0 +1,103 @@
+/* =========================
+   SKILLS SECTION - LIGHT MODE
+========================= */
+
+.skill-section {
+  padding: 80px 7%;
+
+  background: linear-gradient(
+    135deg,
+    #202c45,
+    #246a9a
+  );
+
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+.skill-section h2 {
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  color: white;
+
+  font-size: 40px;
+}
+
+.skill-grid {
+  max-width: 1000px;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(150px, 1fr)
+  );
+
+  gap: 20px;
+}
+
+.skill-item {
+  padding: 20px;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  background-color: rgba(255, 255, 255, 0.15);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+  transform: translateY(-7px);
+
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+
+/* =========================
+   SKILLS SECTION - DARK MODE
+========================= */
+
+body.dark-mode .skill-section {
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #172554
+  );
+
+  color: #f8fafc;
+}
+
+body.dark-mode .skill-section h2 {
+  color: #ffffff;
+}
+
+body.dark-mode .skill-item {
+  background-color: #1e293b;
+
+  border-color: #475569;
+
+  color: #f8fafc;
+}
+
+body.dark-mode .skill-item:hover {
+  background-color: #334155;
+
+  border-color: #38bdf8;
+
+  color: #38bdf8;
+}

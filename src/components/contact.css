@@ -1,0 +1,228 @@
+/* ==============================
+   CONTACT SECTION - LIGHT MODE
+============================== */
+
+.contact-section {
+  padding: 80px 7%;
+  min-height: 70vh;
+
+  background-color: #e0f2fe;
+  color: #172643;
+
+  transition: all 0.5s ease;
+}
+
+.contact-section h2 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+
+  color: #172643;
+}
+
+
+/* ==============================
+   FORM
+============================== */
+
+#contact-form {
+  max-width: 600px;
+  margin: auto;
+
+  padding: 35px;
+
+  background-color: white;
+
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.5s ease;
+}
+
+
+/* ==============================
+   LABEL
+============================== */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-weight: bold;
+
+  color: #172643;
+}
+
+
+/* ==============================
+   INPUT + TEXTAREA
+============================== */
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+
+  padding: 14px;
+
+  box-sizing: border-box;
+
+  border: 2px solid #94a3b8;
+
+  border-radius: 10px;
+
+  background-color: white;
+
+  color: #172643;
+
+  font-size: 16px;
+
+  outline: none;
+
+  transition: all 0.3s ease;
+}
+
+
+/* ==============================
+   HOVER
+============================== */
+
+.form-group input:hover,
+.form-group textarea:hover {
+  border-color: #7d1761;
+}
+
+
+/* ==============================
+   FOCUS
+============================== */
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #7d1761;
+
+  box-shadow: 0 0 0 4px rgba(125, 23, 97, 0.2);
+}
+
+
+/* ==============================
+   SEND BUTTON
+============================== */
+
+#submit {
+  padding: 14px 25px;
+
+  border: none;
+  border-radius: 10px;
+
+  background-color: #7d1761;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+#submit:hover {
+  background-color: #5e1049;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(125, 23, 97, 0.3);
+}
+
+
+/* ==================================================
+   DARK MODE
+================================================== */
+
+body.dark-mode .contact-section {
+  background-color: #020617;
+
+  color: white;
+}
+
+
+/* Dark heading */
+
+body.dark-mode .contact-section h2 {
+  color: white;
+}
+
+
+/* Dark form */
+
+body.dark-mode #contact-form {
+  background-color: #111827;
+
+  border-color: #334155;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7);
+}
+
+
+/* Dark labels */
+
+body.dark-mode .form-group label {
+  color: #f8fafc;
+}
+
+
+/* Dark inputs */
+
+body.dark-mode .form-group input,
+body.dark-mode .form-group textarea {
+  background-color: #1e293b;
+
+  color: white;
+
+  border-color: #475569;
+}
+
+
+/* Dark input hover */
+
+body.dark-mode .form-group input:hover,
+body.dark-mode .form-group textarea:hover {
+  border-color: #38bdf8;
+}
+
+
+/* Dark input focus */
+
+body.dark-mode .form-group input:focus,
+body.dark-mode .form-group textarea:focus {
+  border-color: #38bdf8;
+
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.2);
+}
+
+
+/* Dark button */
+
+body.dark-mode #submit {
+  background-color: #38bdf8;
+
+  color: #020617;
+}
+
+
+/* Dark button hover */
+
+body.dark-mode #submit:hover {
+  background-color: #7dd3fc;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+}

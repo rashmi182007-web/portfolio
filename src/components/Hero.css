@@ -1,0 +1,182 @@
+/* =========================
+   HERO - LIGHT MODE
+========================= */
+
+.hero-section {
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 80px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #dbeafe,
+    #fce7f3
+  );
+
+  color: #172643;
+
+  transition: background 0.5s ease,
+              color 0.5s ease;
+}
+
+.hero-title {
+  font-size: 55px;
+  margin-bottom: 20px;
+  color: #172643;
+
+  transition: 0.3s ease;
+}
+
+/* Hero title hover */
+
+.hero-title:hover {
+  transform: scale(1.03);
+  color: #7d1761;
+}
+
+.tagline {
+  font-size: 20px;
+  color: #475569;
+  margin-bottom: 30px;
+
+  transition: 0.3s ease;
+}
+
+.tagline:hover {
+  color: #7d1761;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Common button */
+
+.btn {
+  padding: 13px 22px;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  display: inline-block;
+
+  transition: all 0.3s ease;
+}
+
+/* Primary button */
+
+.btn-primary {
+  background-color: #7d1761;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #5e1049;
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 8px 20px rgba(125, 23, 97, 0.3);
+}
+
+/* Secondary button */
+
+.btn-secondary {
+  background-color: white;
+
+  color: #7d1761;
+
+  border: 2px solid #7d1761;
+}
+
+.btn-secondary:hover {
+  background-color: #7d1761;
+
+  color: white;
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 8px 20px rgba(125, 23, 97, 0.3);
+}
+
+
+/* =========================
+   HERO - DARK MODE
+========================= */
+
+body.dark-mode .hero-section {
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #312e81
+  );
+
+  color: #ffffff;
+}
+
+body.dark-mode .hero-title {
+  color: #ded3d3;
+}
+
+body.dark-mode .hero-title:hover {
+  color: #f472b6;
+}
+
+body.dark-mode .tagline {
+  color: #cbd5e1;
+}
+
+body.dark-mode .tagline:hover {
+  color: #38bdf8;
+}
+
+/* Dark primary button */
+
+body.dark-mode .btn-primary {
+  background-color: #f472b6;
+
+  color: #020617;
+}
+
+body.dark-mode .btn-primary:hover {
+  background-color: #ec4899;
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 8px 20px rgba(244, 114, 182, 0.3);
+}
+
+/* Dark secondary button */
+
+body.dark-mode .btn-secondary {
+  background-color: transparent;
+
+  color: #38bdf8;
+
+  border-color: #38bdf8;
+}
+
+body.dark-mode .btn-secondary:hover {
+  background-color: #38bdf8;
+
+  color: #020617;
+
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 8px 20px rgba(56, 189, 248, 0.3);
+}

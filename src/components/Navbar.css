@@ -1,0 +1,69 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 7%;
+
+  background-color: white;
+
+  transition: all 0.3s ease;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+
+  color: #7d1761;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+
+  list-style: none;
+}
+
+.nav-links a {
+  color: black;
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+.theme-toggle {
+  border: none;
+
+  background: transparent;
+
+  font-size: 25px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode .navbar {
+  background-color: #1e1e1e;
+}
+
+body.dark-mode .logo {
+  color: #f472b6;
+}
+
+body.dark-mode .nav-links a {
+  color: white;
+}
+
+body.dark-mode .theme-toggle {
+  color: white;
+}
